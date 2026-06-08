@@ -1,0 +1,10 @@
+# HSTS 1.0 Known Hosts database for GNU Wget.
+# Edit at your own risk.
+# <hostname>	<port>	<incl. subdomains>	<created>	<max-age>
+packages.microsoft.com	0	1	1780887030	31536000
+raw.githubusercontent.com	0	0	1780887164	31536000
+bugs.termux.com	0	1	1780912008	31536000
+github.com	0	1	1780912009	31536000
+dotnet.microsoft.com	0	1	1780887050	31536000
+cpan.org	0	1	1780907368	63072010
+www.cpan.org	0	1	1780907368	31536000
